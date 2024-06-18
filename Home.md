@@ -1,6 +1,6 @@
 ![Tornjak](https://github.com/spiffe/tornjak/blob/dev/logos/logo%2Btornjak.3300x1112.jpg)
 
-### Contents
+**Contents**
 1. [What is Tornjak?](#what-is-tornjak)
 2. [What is Tornjak For?](#what-is-tornjak-for)
 3. [Tornjak Components](#tornjak-components)
