@@ -1,0 +1,1 @@
+For a list of Tornjak APIs follow the link [here](https://github.com/spiffe/tornjak/blob/dev/docs/tornjak-ui-api-documentation.md)
