@@ -11,8 +11,8 @@ Tornjak uses the [SPIFFE](https://spiffe.io/)/ [SPIRE](https://spiffe.io/docs/
 
 ![Tornjak Agent Mode](https://github.com/spiffe/tornjak/blob/dev/docs/architecture-diagrams/Tornjak%20Agent%20Mode%20Architecture.png)
 
-Read more about the Tornjak agent[here](https://github.com/spiffe/tornjak/blob/dev/docs/tornjak-agent.md)
+Read more about the Tornjak agent [here](https://github.com/spiffe/tornjak/blob/dev/docs/tornjak-agent.md)
 
 ![Tornjak Manager](https://github.com/spiffe/tornjak/blob/dev/docs/architecture-diagrams/Tornjak%20Manager%20Mode%20Architecture.png)
 
-Read more about the Tornjak manager[here](https://github.com/spiffe/tornjak/blob/dev/docs/tornjak-manager.md)
+Read more about the Tornjak manager [here](https://github.com/spiffe/tornjak/blob/dev/docs/tornjak-manager.md)
