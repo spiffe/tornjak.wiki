@@ -2,7 +2,7 @@
 
 Contents
 1. [What is Tornjak?](#what-is-tornjak)
-2. Tornjak Components
+2. [Tornjak Components](#tornjak-components)
 3. 
 
 # What is Tornjak?
