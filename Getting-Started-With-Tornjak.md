@@ -1,14 +1,14 @@
-SPIFFE/SPIRE Links
+# SPIFFE/SPIRE Links
 * Intro video: https://www.youtube.com/watch?v=-XGKybqTfZo
 * Book: https://spiffe.io/pdf/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf
 * SPIRE Concepts: https://spiffe.io/docs/latest/spire-about/spire-concepts/ 
 
-Tornjak
+# Tornjak Links
 * Repo: https://github.com/spiffe/tornjak
 * List of blogs: https://github.com/spiffe/tornjak/blob/v1.7/docs/blogs.md (Start from last 3)
 * Quickstart: https://github.com/spiffe/tornjak/tree/v1.7/docs/quickstart 
 
-Technology links
+# Technology links
 * Kubernetes [no install, just learning, reading through docs]
     * General docs: https://kubernetes.io/docs/home/
     * Maybe start here: https://kubernetes.io/docs/concepts/overview/
