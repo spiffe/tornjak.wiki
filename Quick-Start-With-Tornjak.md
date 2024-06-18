@@ -1,0 +1,1 @@
+Follow the steps in the link [here](https://github.com/spiffe/tornjak/blob/dev/docs/quickstart/README.md) for a quick start with Tornjak deployment including spire. 
