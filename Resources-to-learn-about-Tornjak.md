@@ -6,7 +6,7 @@
 # Tornjak Links
 * Repo: https://github.com/spiffe/tornjak
 * List of blogs: https://github.com/spiffe/tornjak/blob/v1.7/docs/blogs.md (Start from last 3)
-* Quickstart: https://github.com/spiffe/tornjak/tree/v1.7/docs/quickstart 
+* Quickstart: https://github.com/spiffe/tornjak/blob/dev/docs/quickstart/README.md
 
 # Technology links
 * Kubernetes [no install, just learning, reading through docs]
